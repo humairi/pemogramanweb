@@ -1,6 +1,6 @@
 :root {
     --primary-color: #008080;
-    --primary-color: #008080;
+    --primary-color-dark: #016e6e;
     --secondary-color: #1a252c;
     --accent-color: #ff9800;
     --bg-light: #f4f7f6;
@@ -9,7 +9,7 @@
     --shadow-soft: 0 4px 12 px rgba(0, 0, 0, 0.08);
     --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
     --transition-fast: all 0.3s ease;
-    --white: #ffffff
+    --white: white;
 }
 
 * {
@@ -22,7 +22,7 @@ body {
     font-family: jetbrains-mono, monospace;
     line-height: 1.6;
     color: black;
-    background-color: rgb(240, 245, 245);
+    background-color: rgb(214, 220, 220);
 }
 
 .container {
@@ -68,7 +68,7 @@ nav a {
 
 nav a:hover,
 nav a.active {
-    background-color: rgba(235, 234, 234, 0.25);
+    background-color: var(--primary-color-dark);
     font-weight: bold;
 }
 
@@ -116,8 +116,8 @@ main {
 }
 
 .card:hover {
-    transform: translateY(8px);
-    box-shadow: var(--shadow-hover);
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-soft);
 }
 
 .card-img {
@@ -127,16 +127,16 @@ main {
 }
 
 .card-body {
-    padding: 22px;
+    padding: 24px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
 }
 
 .card-title {
-    font-size: 1.2rem;
+    font-size: 0.9rem;
     color: var(--secondary-color);
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .card-text {
@@ -176,7 +176,7 @@ main {
     font-size: 0.75rem;
     font-weight: bold;
     text-transform: uppercase;
-    background-color: #e0e0e0;
+    background-color: #c5c2c2;
     color: var(--primary-color);
     border-radius: 20px;
     margin-bottom: 12px;
@@ -223,12 +223,12 @@ main {
 }
 
 .btn-primary:hover {
-    background-color: var(--primary-dark);
+    background-color: var(--primary-color-dark);
 }
 
 .pricing-card.features {
     border: 2px solid var(--primary-color);
-    transform: scale(1.03);
+    transform: scale(1.2);
 }
 
 .pricing-card.features:hover {
@@ -244,7 +244,7 @@ footer {
     background-color: var(--secondary-color);
     color: var(--white);
     text-align: center;
-    padding: 20px 0;
+    padding: 20px 9px;
     margin-bottom: 40px;
     font-size: 0.85rem;
 }
@@ -363,7 +363,7 @@ footer {
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     transition: var(--transition-fast);
 }
 
@@ -378,6 +378,7 @@ footer {
     padding: 30px;
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
+    border-bottom: 8px;
 }
 
 .contact-info-card h3 {
@@ -408,7 +409,7 @@ footer {
     font-size: 0.9rem;
     margin: 0;
     opacity: 0.92;
-    line-height: 4px;
+    line-height: 1.5;
 }
 
 .map-container {
